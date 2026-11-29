@@ -98,6 +98,7 @@ const commands: Record<string, string[]> = {
     "",
     "  Email    : paliviriharshavardhan1998@gmail.com",
     "  LinkedIn : linkedin.com/in/harshavardhanpaliviri",
+    "  GitHub   : github.com/hexharsh",
     "  Phone    : +91 9666730668",
     "  Location : Bangalore, Karnataka",
     "",

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Linkedin, Globe, Phone, MapPin, Send, Lock, CheckCircle } from "lucide-react";
+import { Mail, Linkedin, Github, Globe, Phone, MapPin, Send, Lock, CheckCircle } from "lucide-react";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
@@ -46,6 +46,13 @@ export default function Contact() {
       value: "linkedin.com/in/harshavardhanpaliviri",
       href: "https://www.linkedin.com/in/harshavardhanpaliviri",
       color: "cyan",
+    },
+    {
+      icon: Github,
+      label: "GitHub",
+      value: "github.com/hexharsh",
+      href: "https://github.com/hexharsh",
+      color: "green",
     },
     {
       icon: Globe,
